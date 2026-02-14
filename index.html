@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For a Special Person 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="images.png" type="image/png">
+</head>
+<body>
+
+  <div class="selector">
+    <h2>Will you be mine forever? 💕</h2>
+
+    <div class="buttons">
+      <button class="yes" onclick="selectOption('Yes')">Yes 💖</button>
+      <button class="no" id="noBtn" onclick="selectOption('No')">No 💔</button>
+    </div>
+
+    <div id="result"></div>
+
+    <!-- YES VIDEO -->
+    <iframe id="yesVideo"
+      src="https://www.youtube.com/embed/AIoKKQuztVE?enablejsapi=1"
+      frameborder="0"
+      allow="autoplay; encrypted-media"
+      allowfullscreen>
+    </iframe>
+
+    <!-- NO VIDEO -->
+    <iframe id="noVideo"
+      src="https://www.youtube.com/embed/rPzqafs13JM?enablejsapi=1"
+      frameborder="0"
+      allow="autoplay; encrypted-media"
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
